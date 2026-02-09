@@ -1,0 +1,51 @@
+[
+  {
+    "title": "Clean example article",
+    "content": "This is a simple, already clean article used as a control record for the pipeline.",
+    "url": "https://example.com/clean-article",
+    "author": "Alice Author",
+    "published_date": "2024-01-31"
+  },
+  {
+    "title": "   Messy   <b>HTML</b>  title&nbsp; ",
+    "content": "<p>First line with &lt;HTML&gt; tags.</p>\n\n<p>Second   line with   extra   spaces.</p>",
+    "url": "http://example.com/messy-article",
+    "author": "Bob Blogger",
+    "published_date": "31/01/2024"
+  },
+  {
+    "title": "Missing content field example",
+    "url": "https://example.com/missing-content",
+    "author": "Casey Creator",
+    "published_date": "01/31/2024"
+  },
+  {
+    "title": "Invalid URL example",
+    "content": "This record has an invalid URL format that should be caught by validation.",
+    "url": "www.example.com/no-scheme",
+    "author": "Dana Developer",
+    "published_date": "31-01-2024"
+  },
+  {
+    "title": "Short",
+    "content": "Too short.",
+    "url": "https://example.com/too-short-content",
+    "author": "Evan Editor",
+    "published_date": "January 31, 2024"
+  },
+  {
+    "title": "Fancy quotes \u201cand dashes\u201d \u2014 example",
+    "content": "This content uses “curly quotes”, an em dash \u2014, and a non\u00a0breaking space.",
+    "url": "https://example.com/fancy-characters",
+    "author": "Fran Formatter",
+    "published_date": "Jan 31, 2024"
+  },
+  {
+    "title": "Non-dictionary example should fail",
+    "content": "The next item in the list is not a dictionary and should be reported as invalid.",
+    "url": "https://example.com/non-dict",
+    "author": "Nora Narrator",
+    "published_date": "2024/01/31"
+  },
+  12345
+]

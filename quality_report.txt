@@ -1,0 +1,18 @@
+DATA QUALITY REPORT
+===================
+
+Total records processed: 8
+Valid records: 4
+Invalid records: 4
+
+Field completeness (percentage of records where the field is filled):
+  - title: 87%
+  - content: 75%
+  - url: 87%
+  - author: 87%
+
+Common validation failures:
+  - missing required fields: content: 1 occurrences
+  - content is too short (minimum is 20 characters): 2 occurrences
+  - url is not a valid URL: 1 occurrences
+  - record is not a dictionary: 1 occurrences
